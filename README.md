@@ -299,7 +299,13 @@ Run this from your own project's root, naming the agents you use:
 curl -fsSL https://raw.githubusercontent.com/fancy-diamond/fancyodds-api-examples/main/install.sh | sh -s -- claude codex copilot
 ```
 
-Then ask for what you want, for example "keep live odds for these events in memory from the Fancy Odds stream, with resume". Details, manual install and the Claude Code plugin: [skills/README.md](skills/README.md).
+In Claude Code you can install it as a plugin instead:
+
+```
+/plugin install fancyodds --marketplace fancy-diamond/fancyodds-api-examples
+```
+
+Then ask for what you want, for example "keep live odds for these events in memory from the Fancy Odds stream, with resume". Details and manual install: [skills/README.md](skills/README.md).
 
 ## Get an API key
 

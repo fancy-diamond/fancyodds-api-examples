@@ -30,6 +30,14 @@ To install by hand, copy the `skills/fancyodds-api` folder of this repository (t
 
 ### Claude Code, as a plugin
 
+In Claude Code 2.1.275 or later, one step:
+
+```
+/plugin install fancyodds --marketplace fancy-diamond/fancyodds-api-examples
+```
+
+Or from a terminal:
+
 ```bash
 claude plugin marketplace add fancy-diamond/fancyodds-api-examples
 claude plugin install fancyodds@fancyodds
