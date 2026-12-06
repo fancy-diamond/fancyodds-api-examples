@@ -1,0 +1,12 @@
+{
+  "name": "fancyodds",
+  "description": "Agent skills for the Fancy Odds API",
+  "owner": { "name": "The Fancy Odds team", "url": "https://fancyodds.live" },
+  "plugins": [
+    {
+      "name": "fancyodds",
+      "source": "./",
+      "description": "Teaches Claude the Fancy Odds API: live odds over SSE and REST, the four price formats, and result settlement."
+    }
+  ]
+}

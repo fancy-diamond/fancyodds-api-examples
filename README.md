@@ -22,6 +22,7 @@ API reference: **https://docs.fancyodds.live** · Website: **https://fancyodds.l
 - [Running each language](#running-each-language)
 - [OpenAPI spec](#openapi-spec)
 - [Postman collection](#postman-collection)
+- [Use it with Claude, Codex or GitHub Copilot](#use-it-with-claude-codex-or-github-copilot)
 - [Get an API key](#get-an-api-key)
 
 ## What the feed is
@@ -287,6 +288,18 @@ curl -N -H "X-API-Key: $FANCYODDS_KEY" "https://api-sandbox.fancyodds.live/v1/st
 3. Send the requests in order. *In-play events* saves an `eventId`, *One event* saves a `marketId`, and the odds and results calls save their tokens, so each next request just works.
 
 Your key works only from the IP addresses on its allowlist, so send from the **Postman desktop app** on an allowed machine: requests sent through Postman's cloud come from Postman's servers and are refused. *Live stream (SSE)* shows each message as it arrives; stop it to close the stream.
+
+## Use it with Claude, Codex or GitHub Copilot
+
+If you build with a coding agent, give it the API first. This repository carries an **agent skill**: the stream and REST rules, the four price formats, result settlement and tested client code, in the open Agent Skills format that Claude Code, OpenAI Codex and GitHub Copilot all load.
+
+Run this from your own project's root, naming the agents you use:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/fancy-diamond/fancyodds-api-examples/main/install.sh | sh -s -- claude codex copilot
+```
+
+Then ask for what you want, for example "keep live odds for these events in memory from the Fancy Odds stream, with resume". Details, manual install and the Claude Code plugin: [skills/README.md](skills/README.md).
 
 ## Get an API key
 

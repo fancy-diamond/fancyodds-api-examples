@@ -1,0 +1,11 @@
+{
+  "name": "fancyodds",
+  "displayName": "Fancy Odds API",
+  "version": "1.0.0",
+  "description": "Teaches Claude the Fancy Odds API: live odds over SSE and REST, fancy, Khado, bookmaker and match-odds prices, and result settlement.",
+  "author": { "name": "The Fancy Odds team", "url": "https://fancyodds.live" },
+  "homepage": "https://docs.fancyodds.live",
+  "repository": "https://github.com/fancy-diamond/fancyodds-api-examples",
+  "license": "MIT",
+  "keywords": ["odds", "cricket", "sse", "sportsbook", "api"]
+}
