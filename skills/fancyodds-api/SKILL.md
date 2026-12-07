@@ -1,6 +1,6 @@
 ---
 name: fancyodds-api
-description: Build against the Fancy Odds API (fancyodds.live): live cricket, soccer and tennis odds over a Server-Sent Events stream and REST, with session fancy, Khado, bookmaker and match-odds markets and automatic results. Use when code calls api.fancyodds.live or api-sandbox.fancyodds.live, sends an X-API-Key starting fg_test_ or fg_live_, handles ev_/mk_/rn_ ids, or when the user asks to integrate an odds feed, a fancy or bookmaker market, a live odds stream, or result settlement from Fancy Odds.
+description: "Build against the Fancy Odds API (fancyodds.live): live cricket, soccer and tennis odds over a Server-Sent Events stream and REST, with session fancy, Khado, bookmaker and match-odds markets and automatic results. Use when code calls api.fancyodds.live or api-sandbox.fancyodds.live, sends an X-API-Key starting fg_test_ or fg_live_, handles ev_/mk_/rn_ ids, or when the user asks to integrate an odds feed, a fancy or bookmaker market, a live odds stream, or result settlement from Fancy Odds."
 license: MIT
 ---
 
@@ -36,7 +36,7 @@ Poll only if a long-lived connection is impossible: take `GET /v1/odds`, keep it
 - **A `reconnect` message is normal.** Every stream is rotated after about 14 minutes. Reconnect at once with the last id.
 - **Handle all four result actions.** `SETTLED` settle; `CORRECTED` re-settle to the new result; `VOIDED` refund; `UNSETTLED` hold and wait. The entry with the highest `seq` for a market is the current one.
 - **Ids are opaque.** Store `ev_…`, `mk_…`, `rn_…`, `cp_…` and every token exactly as received. Key on ids, never on names: names change, ids do not.
-- **Sandbox limits are fixed:** prices 60 seconds old, 1 open stream, 5 events per stream listed by id (`events=all` answers `400`), 2 requests a second. Results are not delayed.
+- **Sandbox limits are fixed:** 1 open stream, 5 events per stream listed by id (`events=all` answers `400`), 2 requests a second. Prices and results are real time.
 
 ## Errors to handle, not just log
 
