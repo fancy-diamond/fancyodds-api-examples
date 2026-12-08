@@ -1,0 +1,14 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Fancy Odds API",
+  "description": "Reference and client examples for the Fancy Odds API: live odds and results over REST and a Server-Sent Events stream, in curl, Node, Python and PHP.",
+  "excludeFolders": ["postman"],
+  "excludeFiles": ["CONTRIBUTING.md", "LICENSE"],
+  "rules": [
+    "Send the key in the x-api-key header, never in the URL",
+    "A key starting fg_test_ works on https://api-sandbox.fancyodds.live; a key starting fg_live_ works on https://api.fancyodds.live",
+    "Requests must come from an IP address on the key's allowlist",
+    "Keep one Server-Sent Events stream open instead of polling, and resume it with Last-Event-ID",
+    "Take bets on a market only while its status is OPEN"
+  ]
+}
