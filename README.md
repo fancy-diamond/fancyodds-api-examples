@@ -307,6 +307,16 @@ In Claude Code you can install it as a plugin instead:
 
 Then ask for what you want, for example "keep live odds for these events in memory from the Fancy Odds stream, with resume". Details and manual install: [skills/README.md](skills/README.md).
 
+### MCP server
+
+There is also an [MCP server](https://github.com/fancy-diamond/fancyodds-mcp) for the same API. It lets Claude, Cursor and other MCP clients search the API reference, look up any endpoint and read live sandbox data while they work. Nothing to install:
+
+```
+claude mcp add --transport http fancyodds https://mcp.fancyodds.live/mcp
+```
+
+To use your own key, run it locally. Setup for both ways: **https://fancyodds.live/mcp**.
+
 ## Get an API key
 
 1. Message us at **https://fancyodds.live/telegram** with the server IPs you will call from. Requests are accepted only from addresses on your allowlist.
