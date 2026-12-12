@@ -4,6 +4,8 @@ Working code for the **[Fancy Odds API](https://fancyodds.live)**: live **fancy 
 
 API reference: **https://docs.fancyodds.live** · Website: **https://fancyodds.live** · Get a sandbox key: **https://fancyodds.live/telegram**
 
+Official SDKs: `npm install fancyodds` · `pip install fancyodds` ([source](https://github.com/fancy-diamond/fancyodds-sdk))
+
 > Fancy Odds is an independent API provider, not run by or affiliated with Diamond Exchange or Betfair.
 
 ## Contents
@@ -20,6 +22,7 @@ API reference: **https://docs.fancyodds.live** · Website: **https://fancyodds.l
 - [Sandbox limits](#sandbox-limits)
 - [Errors](#errors)
 - [Running each language](#running-each-language)
+- [Official SDKs](#official-sdks)
 - [OpenAPI spec](#openapi-spec)
 - [Postman collection](#postman-collection)
 - [Use it with Claude, Codex or GitHub Copilot](#use-it-with-claude-codex-or-github-copilot)
@@ -274,6 +277,17 @@ Or plain curl, no scripts:
 curl -s --compressed -H "X-API-Key: $FANCYODDS_KEY" "https://api-sandbox.fancyodds.live/v1/events?state=inplay"
 curl -N -H "X-API-Key: $FANCYODDS_KEY" "https://api-sandbox.fancyodds.live/v1/stream?events=ev_k9wtucdybikxygkh"
 ```
+
+## Official SDKs
+
+If you would rather not write the HTTP and stream handling yourself, there are official client libraries for Node.js and Python. Both have no dependencies, read your key from `FANCYODDS_KEY`, pick the sandbox or live base URL from the key's prefix, and keep a stream going across drops with `Last-Event-ID`.
+
+```sh
+npm install fancyodds     # Node.js 18+, TypeScript types included
+pip install fancyodds     # Python 3.9+
+```
+
+Source, docs and every call: https://github.com/fancy-diamond/fancyodds-sdk · [npm](https://www.npmjs.com/package/fancyodds) · [PyPI](https://pypi.org/project/fancyodds/)
 
 ## OpenAPI spec
 
