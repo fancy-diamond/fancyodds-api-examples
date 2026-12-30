@@ -1,8 +1,8 @@
 # Fancy API and cricket odds API examples
 
-Working code for the **[Fancy Odds API](https://fancyodds.live)**: live **fancy and session odds**, **bookmaker rates**, **match odds** and **results** for cricket, plus soccer, tennis and more, over REST and Server-Sent Events. Examples in **Node.js, Python, PHP and curl**, each one a single file you can read in a few minutes.
+Working code for the **[Fancy Odds API](https://fancyodds.live)**: live **[fancy and session odds](https://fancyodds.live/fancy-odds-api)**, **[bookmaker rates](https://fancyodds.live/bookmaker-api)**, **match odds** and **results** for [cricket](https://fancyodds.live/cricket-odds-api), plus soccer, tennis and more, over REST and Server-Sent Events. Examples in **Node.js, Python, PHP and curl**, each one a single file you can read in a few minutes.
 
-API reference: **https://docs.fancyodds.live** · Website: **https://fancyodds.live** · Get a sandbox key: **https://fancyodds.live/telegram**
+API reference: **https://docs.fancyodds.live** · Website: **https://fancyodds.live** · Get a sandbox key: **[enquiry form](https://fancyodds.live/fancy-odds-api#contact)** or [Telegram](https://fancyodds.live/telegram)
 
 Official SDKs: `npm install fancyodds` · `pip install fancyodds` ([source](https://github.com/fancy-diamond/fancyodds-sdk))
 
@@ -43,7 +43,7 @@ The API is for **server-to-server** use. Keys work only from the server IPs you 
 ## Quickstart
 
 ```bash
-export FANCYODDS_KEY="fg_test_…"           # your sandbox key, from https://fancyodds.live/telegram
+export FANCYODDS_KEY="fg_test_…"           # your sandbox key, from https://fancyodds.live/fancy-odds-api#contact
 cd fancyodds-api-examples
 node node/list-inplay.mjs                # what is in play now
 node node/event-markets.mjs              # one event, every market, prices decoded
@@ -333,7 +333,7 @@ To use your own key, run it locally. Setup for both ways: **https://fancyodds.li
 
 ## Get an API key
 
-1. Message us at **https://fancyodds.live/telegram** with the server IPs you will call from. Requests are accepted only from addresses on your allowlist.
+1. Fill in the short **[enquiry form](https://fancyodds.live/fancy-odds-api#contact)**, or message us on [Telegram](https://fancyodds.live/telegram). We will reply to ask for the server IPs you will call from: requests are accepted only from addresses on your allowlist.
 2. We issue a sandbox key (`fg_test_…`). It is shown once; we keep only a hash, so store it safely. A lost key is replaced, not recovered.
 3. Build against the sandbox with these examples and the [API reference](https://docs.fancyodds.live).
 4. When you are ready, ask for a live key (`fg_live_…`) for `https://api.fancyodds.live`.
